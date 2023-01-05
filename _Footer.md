@@ -1,5 +1,5 @@
-## Support Us
-
-Wsparcie użytkowania przez udostępnianieg TurboFerro™ z przyjaciółmi i innymi towarzyszami. Dołącz do naszego telegramu 
-[channel](https://t.me/Anonymousxtutaj) oraz [group](https://t.me/Anonymousx). Możesz również pomóc w korzystaniu, dając gwiazdkę naszemu githubowi 
-[repo](https://github.com/AnonymousXTutaj/TurboFerro).
+## WSPARCIE
+Wsparcie użytkowania poprzez udostępnianie TurboFerro™ do potencjalnie zainteresowanych odbiorców modułu.
+Telegram:
+[Kanał](https://t.me/Anonymousxtutaj)  [Grupa](https://t.me/Anonymousx). Możesz również ocenić mnie na githubie, dając gwiazdkę. 
+[repo](https://github.com/anonymousik/TurboFerro-MM/).
